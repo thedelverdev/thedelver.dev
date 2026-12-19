@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kishore G — Full Stack Developer</title>
+<meta name="claude:search" content="A premium dark personal portfolio website for a full stack developer known as Delver. It has a large hero with an arched photo, a scroll-lit story, a sticky scrolling case study with app screenshots, experience, a bento grid of builds, skills, contact cards and a hidden terminal. Resembles an Apple-style developer portfolio or personal homepage.">
+<meta name="description" content="Kishore G, aka Delver — full stack developer who digs to the bottom of things, then builds them.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23ff5a3c'/%3E%3Ctext x='32' y='45' font-family='Arial,sans-serif' font-weight='800' font-size='38' fill='white' text-anchor='middle'%3ED%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://thedelver.dev/">
+<meta property="og:title" content="Kishore G · aka Delver">
+<meta property="og:description" content="I dig to the bottom of things, then build them. Full stack developer — Java, Spring Boot, Angular.">
+<meta property="og:image" content="https://thedelver.dev/og.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://thedelver.dev/og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#07080c;--bg2:#0b0d13;--card:#10131b;--line:rgba(255,255,255,.09);--ink:#f3f5f9;--dim:#9aa3b5;--mute:#5d6577;--hot:#ff5a3c;--hot2:#ffb199;--sky:#8fb8ff;--ease:cubic-bezier(.2,.7,.1,1)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:100;opacity:.05;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;line-height:1.02;margin:0;letter-spacing:-.03em}
+h2{font-size:clamp(36px,6vw,72px)}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(18px,4vw,40px)}
+section{padding:clamp(80px,12vw,160px) 0;position:relative}
+.lead{color:var(--dim);font-size:clamp(16px,1.6vw,19px);max-width:60ch}
+.rv{opacity:0;transform:translateY(36px);filter:blur(8px);transition:opacity 1s var(--ease),transform 1s var(--ease),filter 1s var(--ease)}.rv.in{opacity:1;transform:none;filter:none}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;font-weight:600;text-decoration:none;border:0;font-size:16px;cursor:pointer;transition:transform .3s var(--ease),background .3s,box-shadow .3s}
+.b1{background:var(--ink);color:var(--bg)}.b1:hover{box-shadow:0 10px 40px -8px rgba(255,255,255,.35)}
+.b2{background:rgba(255,255,255,.06);color:var(--ink);border:1px solid var(--line);backdrop-filter:blur(10px)}.b2:hover{background:rgba(255,255,255,.12)}
+.spot{position:relative;overflow:hidden;background:var(--card);border:1px solid var(--line);border-radius:28px}
+.spot::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(420px circle at var(--mx,50%) var(--my,-20%),rgba(255,90,60,.13),transparent 60%);opacity:0;transition:opacity .4s}
+.spot:hover::before{opacity:1}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none;filter:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+#prog{position:fixed;top:0;left:0;height:2px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--hot),var(--hot2));z-index:60}
+nav{position:fixed;top:14px;left:0;right:0;z-index:40;pointer-events:none}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.pill{pointer-events:auto;display:flex;align-items:center;gap:4px;padding:6px;border-radius:999px;background:rgba(16,19,27,.65);backdrop-filter:blur(18px) saturate(160%);border:1px solid var(--line)}
+.logo{pointer-events:auto;display:flex;align-items:center;gap:10px;text-decoration:none;font:700 17px "Inter Tight";padding:6px 14px 6px 6px;border-radius:999px;background:rgba(16,19,27,.65);backdrop-filter:blur(18px);border:1px solid var(--line)}
+.logo b{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--hot);color:#fff;font-size:16px}
+.logo small{font:500 13px Inter;color:var(--dim)}
+.pill a{padding:9px 16px;border-radius:999px;font-size:14px;color:var(--dim);text-decoration:none;transition:color .2s,background .2s}
+.pill a:hover{color:var(--ink);background:rgba(255,255,255,.06)}
+.pill a.cta{background:var(--ink);color:var(--bg);font-weight:600}
+@media(max-width:820px){.pill a:not(.cta){display:none}.logo small{display:none}}
+</style>
+<div id="prog"></div>
+<nav><div class="wrap">
+  <a class="logo" href="#top"><b>D</b>Kishore G<small>aka Delver</small></a>
+  <div class="pill"><a href="#story">Story</a><a href="#agamya">Agamya</a><a href="#work">Work</a><a href="#builds">Builds</a><a class="cta" href="#contact">Let's talk</a></div>
+</div></nav>
+
+<style>
+.hero{min-height:100svh;display:flex;align-items:center;padding:120px 0 60px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;width:900px;height:900px;right:-260px;top:-200px;border-radius:50%;background:radial-gradient(circle,rgba(255,90,60,.22),rgba(255,90,60,0) 62%);filter:blur(20px);animation:breathe 9s ease-in-out infinite}
+.hero::after{content:"";position:absolute;width:700px;height:700px;left:-300px;bottom:-320px;border-radius:50%;background:radial-gradient(circle,rgba(143,184,255,.14),transparent 62%)}
+@keyframes breathe{50%{transform:scale(1.08) translate(-20px,20px)}}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.85fr);gap:clamp(32px,6vw,90px);align-items:center;width:100%}
+@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.status{display:inline-flex;align-items:center;gap:10px;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.04);font-size:14px;color:var(--dim)}
+.status i{width:8px;height:8px;border-radius:50%;background:#5cf0a4;box-shadow:0 0 12px #5cf0a4;animation:pulse 2s infinite}
+@keyframes pulse{50%{opacity:.4}}
+.hero h1{font-size:clamp(68px,13vw,168px);letter-spacing:-.055em;margin:24px 0 10px;line-height:.9}
+.hero h1 .ch{display:inline-block;opacity:0;transform:translateY(60%) rotate(6deg);animation:up .9s var(--ease) forwards}
+.hero h1 .dot{color:var(--hot)}
+@keyframes up{to{opacity:1;transform:none}}
+.aka{font:600 clamp(18px,2.2vw,24px) "Inter Tight";color:var(--dim);margin-bottom:22px}
+.aka b{color:var(--ink)}
+.role{font:500 clamp(17px,1.8vw,20px) Inter;color:var(--sky);min-height:1.6em;margin-bottom:14px}
+.role span{border-right:2px solid var(--hot);padding-right:3px;animation:caret 1s steps(1) infinite}
+@keyframes caret{50%{border-color:transparent}}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.arch{position:relative;justify-self:center;width:min(100%,420px)}
+.arch .frame{aspect-ratio:4/5;border-radius:999px 999px 32px 32px;overflow:hidden;border:1px solid rgba(255,255,255,.14);box-shadow:0 60px 120px -40px rgba(255,90,60,.5),0 0 0 10px rgba(255,255,255,.02);transform:perspective(1000px) rotateY(var(--ry,0deg)) rotateX(var(--rx,0deg));transition:transform .5s var(--ease)}
+.arch img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.04)}
+.tag{position:absolute;display:flex;align-items:center;gap:8px;padding:10px 14px;border-radius:16px;font-size:13px;font-weight:600;background:rgba(16,19,27,.72);backdrop-filter:blur(14px);border:1px solid var(--line);box-shadow:0 20px 50px rgba(0,0,0,.45);animation:bob 6s ease-in-out infinite;white-space:nowrap}
+.tag i{width:8px;height:8px;border-radius:50%;background:var(--hot)}
+.tag.t1{top:18%;left:-28px}.tag.t2{top:48%;right:-30px;animation-delay:-2s}.tag.t3{bottom:9%;left:-14px;animation-delay:-4s}
+.tag.t2 i{background:var(--sky)}.tag.t3 i{background:#5cf0a4}
+@keyframes bob{50%{transform:translateY(-10px)}}
+@media(max-width:560px){.tag.t1{left:6px}.tag.t2{right:6px}.tag.t3{left:12px}}
+.scroll{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);width:26px;height:42px;border:2px solid var(--line);border-radius:20px;z-index:1}
+.scroll::after{content:"";position:absolute;left:50%;top:8px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:var(--dim);animation:wheel 1.8s infinite}
+@keyframes wheel{to{transform:translateY(12px);opacity:0}}
+@media(max-height:700px){.scroll{display:none}}
+</style>
+<header class="hero" id="top"><div class="wrap">
+  <div>
+    <div class="status"><i></i>Building Agamya · Bengaluru · Open to new builds</div>
+    <h1 id="name" aria-label="Kishore.">Kishore.</h1>
+    <div class="aka">aka <b>Delver</b> — I dig to the bottom of things, then build them.</div>
+    <div class="role" aria-live="polite"><span id="type">I build secure full stack apps.</span></div>
+    <p class="lead">I design, build and ship full stack software — four years deep in Java, Spring Boot, Angular and MongoDB. An electronics engineer with a cybersecurity streak, I like making things that are both useful and hard to misuse.</p>
+    <div class="btns"><a class="btn b1 mag" href="#agamya">See what I'm building →</a><a class="btn b2 mag" href="#contact">Start a project</a></div>
+  </div>
+  <div class="arch">
+    <div class="frame" id="frame"><img src="kishore.jpg" alt="Kishore standing in front of Mysuru Palace" width="800" height="1000"></div>
+    <div class="tag t1"><i></i>Building Agamya</div>
+    <div class="tag t2"><i></i>Google Cloud certified</div>
+    <div class="tag t3"><i></i>4 yrs full stack</div>
+  </div>
+</div><div class="scroll" aria-hidden="true"></div></header>
+
+<style>
+.marq{border-block:1px solid var(--line);overflow:hidden;background:var(--bg2);-webkit-mask:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.track{display:flex;gap:56px;width:max-content;padding:22px 0;animation:mq 40s linear infinite;font:600 clamp(18px,2vw,24px) "Inter Tight";color:var(--mute)}
+.track span{display:flex;align-items:center;gap:56px}.track span::after{content:"";width:6px;height:6px;border-radius:50%;background:var(--hot)}
+@keyframes mq{to{transform:translateX(-50%)}}
+</style>
+<div class="marq"><div class="track" id="track"></div></div>
+
+<style>
+.lit{font:600 clamp(28px,4.6vw,58px)/1.15 "Inter Tight";letter-spacing:-.03em;max-width:22ch}
+.lit .w{color:#2a2f3b;transition:color .3s}
+.lit .w.on{color:var(--ink)}.lit .w.hl.on{color:var(--hot)}
+.path{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:clamp(56px,8vw,100px);position:relative}
+.path::before{content:"";position:absolute;left:0;right:0;top:15px;height:1px;background:linear-gradient(90deg,var(--line),var(--hot),var(--line))}
+@media(max-width:860px){.path{grid-template-columns:minmax(0,1fr)}.path::before{display:none}}
+.stop{position:relative;padding-top:44px}
+.stop::before{content:"";position:absolute;top:8px;left:0;width:15px;height:15px;border-radius:50%;background:var(--bg);border:2px solid var(--hot);box-shadow:0 0 0 6px rgba(255,90,60,.12)}
+@media(max-width:860px){.stop{padding:0 0 0 34px}.stop::before{top:4px}}
+.stop small{color:var(--hot2);font-size:13px;font-weight:600}
+.stop b{display:block;font:700 20px "Inter Tight";margin:4px 0 6px}
+.stop p{margin:0;color:var(--dim);font-size:15px}
+</style>
+<section id="story"><div class="wrap">
+  <p class="lit" id="lit">I started with circuits, fell for security, and now build full stack software that is useful and hard to misuse.</p>
+  <div class="path">
+    <div class="stop rv"><small>2018 – 2022</small><b>Electronics</b><p>B.E. in ECE at SCSVMV, Kanchipuram. Where the "how does it work" habit began.</p></div>
+    <div class="stop rv"><small>2022 – 2023</small><b>Google</b><p>Android malware analysis and AI content filters for Google Bard, via Cognizant.</p></div>
+    <div class="stop rv"><small>2024</small><b>Security &amp; cloud</b><p>PG Program in Cybersecurity, then Google Associate Cloud Engineer.</p></div>
+    <div class="stop rv"><small>2023 – 2026</small><b>Ford GRID</b><p>Full stack on a global recall platform — Java 17, Spring Boot, Angular, MongoDB.</p></div>
+    <div class="stop rv"><small>Now</small><b>Agamya</b><p>Designing and building a secure reading room, end to end.</p></div>
+  </div>
+</div></section>
+
+<style>
+#agamya{background:linear-gradient(180deg,var(--bg),#0a0c14 30%,#0a0c14 70%,var(--bg))}
+.ahead{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:end;margin-bottom:clamp(48px,7vw,90px)}
+@media(max-width:860px){.ahead{grid-template-columns:minmax(0,1fr)}}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;background:rgba(255,90,60,.12);color:var(--hot2);font-size:14px;font-weight:600;margin-bottom:20px}
+.chip i{width:7px;height:7px;border-radius:50%;background:var(--hot);animation:pulse 2s infinite}
+.sticky{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(28px,5vw,72px)}
+.stage{position:sticky;top:110px;height:fit-content}
+.device{border-radius:22px;overflow:hidden;border:1px solid rgba(255,255,255,.12);background:#05070d;box-shadow:0 60px 140px -50px rgba(79,134,255,.45)}
+.bar{display:flex;align-items:center;gap:7px;padding:12px 16px;background:#0d1018;border-bottom:1px solid var(--line);font-size:12px;color:var(--mute)}
+.bar i{width:10px;height:10px;border-radius:50%;background:#262b38}.bar i:first-child{background:#ff5f57}.bar i:nth-child(2){background:#febc2e}.bar i:nth-child(3){background:#28c840}
+.bar span{margin:0 auto;padding:3px 40px;border-radius:8px;background:#151925}
+.screens{position:relative;aspect-ratio:16/10}
+.screens img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.03);transition:opacity .7s var(--ease),transform .9s var(--ease)}
+.screens img.on{opacity:1;transform:none}
+.dots{display:flex;gap:8px;justify-content:center;margin-top:18px}
+.dots i{width:28px;height:4px;border-radius:2px;background:#232838;transition:background .4s,width .4s}.dots i.on{background:var(--hot);width:44px}
+.panel{min-height:70vh;display:flex;flex-direction:column;justify-content:center;opacity:.25;transition:opacity .6s}
+.panel.on{opacity:1}
+.panel small{color:var(--hot2);font-weight:600;font-size:14px}
+.panel h3{font-size:clamp(28px,3.4vw,42px);margin:10px 0 14px}
+.panel p{color:var(--dim);margin:0;font-size:17px;max-width:42ch}
+.panel .m{display:none}
+@media(max-width:860px){.sticky{grid-template-columns:minmax(0,1fr)}.stage{display:none}.panel{min-height:0;opacity:1;padding:28px 0}.panel .m{display:block;width:100%;height:auto;border-radius:16px;border:1px solid var(--line);margin-bottom:20px}}
+.flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:clamp(60px,8vw,110px)}
+@media(max-width:860px){.flow{grid-template-columns:minmax(0,1fr)}}
+.flow .spot{padding:24px 20px;border-radius:22px}
+.flow small{color:var(--mute);font-weight:600;font-size:13px}
+.flow b{display:block;font:700 19px "Inter Tight";margin:8px 0 6px}
+.flow p{margin:0;font-size:14px;color:var(--dim)}
+.flow .spot.hot{background:var(--hot);border-color:var(--hot)}.flow .spot.hot p,.flow .spot.hot small{color:#fff}
+.road{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:14px;border:1px solid var(--line);border-radius:22px;overflow:hidden}
+@media(max-width:700px){.road{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.road div{padding:20px;font-size:14px;color:var(--dim);border-right:1px solid var(--line)}
+.road div:first-child{background:rgba(255,90,60,.1);color:var(--ink)}
+.road b{display:block;font:700 17px "Inter Tight";color:var(--ink);margin-bottom:4px}
+.stack{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.stack span{padding:8px 14px;border-radius:999px;border:1px solid var(--line);font-size:14px;color:var(--dim)}
+</style>
+<section id="agamya"><div class="wrap">
+  <div class="ahead">
+    <div class="rv"><span class="chip"><i></i>Featured build · in active development</span><h2>A reading room that never hands over the book.</h2></div>
+    <p class="lead rv">Rare manuscripts deserve to be studied, not pirated. Agamya lets a trusted community read Bengali, Hindi and Sanskrit manuscripts from anywhere, while the originals never leave the server. I'm building it end to end — architecture, backend, frontend and deployment.</p>
+  </div>
+  <div class="sticky">
+    <div class="stage" aria-hidden="true">
+      <div class="device"><div class="bar"><i></i><i></i><i></i><span>agamya</span></div>
+        <div class="screens" id="screens"><img class="on" src="agamya-main.jpg" alt="" width="1200" height="750"><img src="agamya-library.jpg" alt="" width="1200" height="750" loading="lazy"><img src="agamya-reader.jpg" alt="" width="1200" height="750" loading="lazy"><img src="agamya-reader.jpg" alt="" width="1200" height="750" loading="lazy"></div>
+      </div>
+      <div class="dots" id="dots"><i class="on"></i><i></i><i></i><i></i></div>
+      <p style="text-align:center;color:var(--mute);font-size:13px;margin-top:12px">Design previews · sample content</p>
+    </div>
+    <div>
+      <div class="panel on" data-i="0"><img class="m" src="agamya-main.jpg" alt="Agamya landing page: Rare texts. Open to you." loading="lazy" width="1200" height="750"><small>The front door</small><h3>Rare texts. Open to you.</h3><p>A calm, dark landing that invites students in. Written in Agamya's own voice, with a soft flame glow at its heart.</p></div>
+      <div class="panel" data-i="1"><img class="m" src="agamya-library.jpg" alt="Agamya library with manuscript cards" loading="lazy" width="1200" height="750"><small>The library</small><h3>Pick up where you left off.</h3><p>Continue reading, favourites, and a clear split between open texts and premium ones that need a membership.</p></div>
+      <div class="panel" data-i="2"><img class="m" src="agamya-reader.jpg" alt="Agamya reader with a watermarked page and notes" loading="lazy" width="1200" height="750"><small>The reader</small><h3>Every page carries your name.</h3><p>Scanned pages with a per-user watermark baked into the pixels, plus private notes pinned to the exact verse you're studying.</p></div>
+      <div class="panel" data-i="3"><small>Under the hood</small><h3>Tiles, not files.</h3><p>Pages are rendered server-side and streamed as short-lived image tiles into a canvas viewer — there's no PDF to steal. Access is decided by role-based tiers plus per-manuscript grants.</p></div>
+    </div>
+  </div>
+  <div class="flow" id="flow">
+    <div class="spot rv"><small>Step 1</small><b>Sign in</b><p>Account with a clearance level and per-manuscript grants.</p></div>
+    <div class="spot rv"><small>Step 2</small><b>Access check</b><p>Role-based tiers plus ACL exceptions decide what opens.</p></div>
+    <div class="spot rv hot"><small>Step 3</small><b>Watermark</b><p>Your identity is baked into every page, server-side.</p></div>
+    <div class="spot rv"><small>Step 4</small><b>Tile</b><p>Short-lived image tiles — never a downloadable file.</p></div>
+    <div class="spot rv"><small>Step 5</small><b>Canvas reader</b><p>Angular canvas viewer with notes beside each page.</p></div>
+  </div>
+  <div class="road rv"><div><b>Now</b>Redesign + reader rebuild</div><div><b>Next</b>GCP launch, MVP with real users</div><div><b>Then</b>Subscriptions for exclusive texts</div><div><b>Later</b>Native mobile, forensic watermarks</div></div>
+  <div class="stack rv"><span>Spring Boot</span><span>Java</span><span>Angular</span><span>TypeScript</span><span>Canvas rendering</span><span>Role + ACL access</span><span>Server-side watermarking</span><span>Google Cloud</span></div>
+</div></section>
+
+<style>
+.jobs{display:grid;gap:16px;margin-top:clamp(40px,6vw,64px)}
+.job{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:32px;padding:clamp(24px,3.5vw,40px)}
+@media(max-width:800px){.job{grid-template-columns:minmax(0,1fr);gap:14px}}
+.job h3{font-size:clamp(26px,3vw,34px)}
+.job .meta{color:var(--dim);font-size:14px;margin-top:10px;line-height:1.7}
+.job .meta b{color:var(--hot2);font-weight:600}
+.job ul{margin:0;padding:0;list-style:none;display:grid;gap:12px}
+.job li{position:relative;padding-left:22px;color:#c7cedb}
+.job li::before{content:"";position:absolute;left:0;top:.7em;width:8px;height:2px;background:var(--hot)}
+.pills{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px}
+.pills span{font-size:13px;padding:5px 11px;border-radius:999px;background:rgba(143,184,255,.08);color:var(--sky)}
+</style>
+<section id="work"><div class="wrap">
+  <h2 class="rv">Where I've shipped.</h2>
+  <p class="lead rv" style="margin-top:18px">Software Engineer at Cognizant Technology Solutions since 2022, on two global client platforms.</p>
+  <div class="jobs">
+    <div class="job spot rv"><div><h3>Ford Motor Company</h3><div class="meta"><b>GRID</b> · Global Recall Implementation Database<br>Software Engineer, Full Stack<br>Nov 2023 – Nov 2026 · Chennai</div></div>
+      <div><ul><li>Built MongoDB views with indexing to replace record-by-record Java processing behind a filterable master-data dashboard, speeding it up across lakhs of records.</li><li>Developed Java 17 Spring Boot microservices and REST APIs for a recall platform used across multiple organisational units.</li><li>Built Angular reactive forms with validation, so only complete, correctly formatted data gets submitted.</li><li>Grew from GitHub Copilot-assisted development to owning features independently, inside a Gradle build alongside the DevOps team's Docker and GCP pipelines.</li></ul>
+      <div class="pills"><span>Java 17</span><span>Spring Boot</span><span>Angular</span><span>MongoDB</span><span>Gradle</span><span>REST</span></div></div></div>
+    <div class="job spot rv"><div><h3>Google LLC</h3><div class="meta"><b>App security</b> · AI content validation<br>Jr. Software Engineer<br>Jul 2022 – Sep 2023 · Bengaluru</div></div>
+      <div><ul><li>Decompiled and ran Android apps in emulators to catch malicious behaviour such as spyware and rootkit patterns, feeding Google's app-safety review.</li><li>Built regex-based filters that flagged policy-violating and offensive content in Google Bard's AI responses.</li></ul>
+      <div class="pills"><span>Static &amp; dynamic analysis</span><span>Android malware</span><span>Regex</span><span>AI content validation</span></div></div></div>
+  </div>
+</div></section>
+
+<style>
+#builds{background:var(--bg2);border-block:1px solid var(--line)}
+.bento{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-rows:minmax(220px,auto);gap:16px;margin-top:clamp(40px,6vw,64px)}
+.bento>div,.bento>button{padding:28px;display:flex;flex-direction:column;gap:10px;align-items:stretch;justify-content:flex-start}
+.b-a{grid-column:span 3}.b-b{grid-column:span 3}.b-c{grid-column:span 2}.b-d{grid-column:span 2}.b-e{grid-column:span 2}
+@media(max-width:900px){.bento>div{grid-column:span 6!important}}
+.ico{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;font:800 18px "Inter Tight";color:#0b0d13;background:var(--c)}
+.bento h3{font-size:24px;margin-top:8px}
+.bento p{margin:0;color:var(--dim);font-size:15px;flex:1}
+.bento a{color:var(--hot2);font-weight:600;text-decoration:none;font-size:15px}
+.glow{position:absolute;width:260px;height:260px;border-radius:50%;right:-90px;bottom:-110px;background:var(--c);opacity:.18;filter:blur(50px);pointer-events:none}
+.termtile{background:#05070d!important;font-family:"JetBrains Mono",monospace;cursor:pointer;text-align:left;color:var(--ink);font-size:14px}
+.termtile pre{margin:6px 0 0;color:#8af5c0;font:13px/1.7 "JetBrains Mono",monospace;white-space:pre-wrap;flex:1}
+.cloud{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.cloud span{padding:7px 13px;border-radius:999px;border:1px solid var(--line);font-size:13px;color:var(--dim);transition:background .3s,color .3s}
+.cloud span:hover{background:var(--hot);color:#fff;border-color:var(--hot)}
+</style>
+<section id="builds"><div class="wrap">
+  <h2 class="rv">Small tools, shipped and used.</h2>
+  <p class="lead rv" style="margin-top:18px">Each one solves a real problem for a real person — usually someone close to me.</p>
+  <div class="bento" id="bento"></div>
+</div></section>
+
+<style>
+.sk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:clamp(40px,6vw,64px)}
+@media(max-width:900px){.sk{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:520px){.sk{grid-template-columns:minmax(0,1fr)}}
+.sk>div{padding:26px}
+.sk h3{font-size:16px;color:var(--hot2);font-family:Inter;font-weight:600;letter-spacing:0;margin-bottom:14px}
+.sk ul{list-style:none;margin:0;padding:0;display:grid;gap:9px;font-weight:500}
+.creds{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}
+@media(max-width:760px){.creds{grid-template-columns:minmax(0,1fr)}}
+.creds>div{padding:24px 26px}
+.creds b{display:block;font:700 19px "Inter Tight";margin-bottom:4px}
+.creds span{font-size:14px;color:var(--dim)}
+.now{margin-top:24px;color:var(--dim)}.now b{color:var(--ink)}
+</style>
+<section id="skills"><div class="wrap">
+  <h2 class="rv">The toolkit.</h2>
+  <div class="sk" id="sk"></div>
+  <div class="creds">
+    <div class="spot rv"><b>Google Associate Cloud Engineer</b><span>Google Cloud · valid to Nov 2027</span></div>
+    <div class="spot rv"><b>PG Program in Cybersecurity</b><span>Great Learning · 2024</span></div>
+    <div class="spot rv"><b>B.E. Electronics &amp; Communication</b><span>SCSVMV, Kanchipuram · 2018–2022</span></div>
+  </div>
+  <p class="now rv"><b>Currently exploring:</b> distributed systems (MIT 6.824), Spring Data JPA, and algorithms in Java.</p>
+</div></section>
+
+<style>
+#contact{text-align:center;overflow:hidden}
+#contact::before{content:"";position:absolute;left:50%;top:40%;width:1100px;height:700px;transform:translate(-50%,-50%);background:radial-gradient(ellipse,rgba(255,90,60,.28),transparent 65%);pointer-events:none}
+#contact .wrap{position:relative}
+#contact h2{font-size:clamp(48px,10vw,128px);letter-spacing:-.05em}
+#contact h2 em{font-style:normal;color:var(--hot)}
+#contact .lead{margin:24px auto 44px}
+.cgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;max-width:900px;margin:0 auto;text-align:left}
+@media(max-width:700px){.cgrid{grid-template-columns:minmax(0,1fr)}}
+.cc{display:block;padding:22px;text-decoration:none;transition:transform .4s var(--ease),border-color .3s}
+.cc:hover{transform:translateY(-4px);border-color:rgba(255,90,60,.5)}
+.cc b{display:flex;justify-content:space-between;font:700 20px "Inter Tight";margin-bottom:6px}
+.cc b::after{content:"↗";color:var(--hot)}
+.cc span{font-size:14px;color:var(--dim);overflow-wrap:anywhere}
+#contact .btns{justify-content:center;margin-top:30px}
+.hot{background:var(--hot);color:#fff}.hot:hover{box-shadow:0 12px 40px -8px rgba(255,90,60,.7)}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mute);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+.thint{background:none;border:0;color:var(--mute);font:inherit;cursor:pointer;padding:0}.thint:hover{color:var(--ink)}
+kbd{font-family:"JetBrains Mono",monospace;padding:1px 7px;border:1px solid var(--line);border-radius:6px;color:var(--dim)}
+</style>
+<section id="contact"><div class="wrap">
+  <h2 class="rv">Got something<br>to <em>build?</em></h2>
+  <p class="lead rv">A web app, an internal tool, a platform that has to keep its content safe — if you have an idea that needs building and shipping, I'd love to hear it. Email reaches me fastest.</p>
+  <div class="cgrid rv">
+    <a class="cc spot" href="mailto:kishoreg.swe@gmail.com?subject=Let%27s%20build%20something"><b>Email</b><span>kishoreg.swe@gmail.com</span></a>
+    <a class="cc spot" href="https://www.linkedin.com/in/my-kishore-g" target="_blank" rel="noopener"><b>LinkedIn</b><span>in/my-kishore-g</span></a>
+    <a class="cc spot" href="https://github.com/thedelverdev" target="_blank" rel="noopener"><b>GitHub</b><span>thedelverdev</span></a>
+  </div>
+  <div class="btns rv"><a class="btn hot mag" href="Kishore_G_Resume.pdf" download>Download résumé ↓</a><button class="btn b2 mag" id="copy" type="button">Copy email</button></div>
+</div></section>
+<footer><div class="wrap"><span>© 2026 Kishore G · Delver · Bengaluru, India</span><span>thedelver.dev · <button id="topen" class="thint" type="button">press <kbd>`</kbd> to delve deeper</button></span></div></footer>
+
+<style>
+#term{position:fixed;right:16px;bottom:16px;width:min(620px,calc(100vw - 32px));height:min(420px,70vh);z-index:80;display:flex;flex-direction:column;background:rgba(5,7,13,.94);backdrop-filter:blur(20px);border:1px solid var(--line);border-radius:18px;box-shadow:0 40px 100px rgba(0,0,0,.7);font:14px/1.6 "JetBrains Mono",monospace;overflow:hidden;opacity:0;transform:translateY(20px) scale(.97);pointer-events:none;transition:opacity .3s var(--ease),transform .3s var(--ease)}
+#term.on{opacity:1;transform:none;pointer-events:auto}
+.tbar{display:flex;align-items:center;gap:7px;padding:10px 14px;background:#0d1018;color:var(--mute);font-size:12px}
+.tbar i{width:11px;height:11px;border-radius:50%;background:#262b38}.tbar i:first-child{background:#ff5f57}.tbar i:nth-child(2){background:#febc2e}.tbar i:nth-child(3){background:#28c840}
+.tbar button{margin-left:auto;background:none;border:0;color:var(--dim);font-size:20px;cursor:pointer;width:36px;height:36px}
+#tout{flex:1;overflow-y:auto;padding:12px 14px;white-space:pre-wrap;color:#cfe0ff}
+#tout .c{color:var(--hot2)}#tout .g{color:#8af5c0}
+.tin{display:flex;gap:8px;padding:0 14px 12px;color:#8af5c0}
+.tin input{flex:1;background:none;border:0;outline:0;color:#fff;font:16px "JetBrains Mono",monospace}
+</style>
+<div id="term" role="dialog" aria-label="Delver terminal">
+  <div class="tbar"><i></i><i></i><i></i>delver@thedelver.dev — zsh<button id="tclose" aria-label="Close terminal">×</button></div>
+  <div id="tout"></div>
+  <form class="tin" id="tform"><label for="tcmd">delver ~ %</label><input id="tcmd" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Terminal command"></form>
+</div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+// hero letters
+const nm=$('name');nm.innerHTML=[...'Kishore'].map((c,i)=>`<span class="ch" style="animation-delay:${.15+i*.06}s">${c}</span>`).join('')+`<span class="ch dot" style="animation-delay:.6s">.</span>`;
+
+// marquee
+const stack=["Java","Spring Boot","Angular","TypeScript","MongoDB","REST APIs","Docker","Google Cloud","Microservices","Cybersecurity"];
+$('track').innerHTML=[...stack,...stack].map(s=>`<span>${s}</span>`).join('');
+
+// scroll-lit words
+const lit=$('lit'),hl=['security,','useful','misuse.'];
+lit.innerHTML=lit.textContent.split(' ').map(w=>`<span class="w${hl.includes(w)?' hl':''}">${w}</span>`).join(' ');
+const words=[...lit.querySelectorAll('.w')];
+
+// bento
+const builds=[
+ {k:'b-a',i:'IU',c:'#ff8a6b',t:'India Uncut Studio',d:'A browser-based post generator for a faceless Instagram page on Indian current affairs and heritage. One HTML file with carousels, a draft library and PNG/ZIP export.'},
+ {k:'b-b',i:'P',c:'#ffd27a',t:'Daily Panchangam Card',d:'A phone-friendly, one-tap tool that makes a daily Tamil panchangam image, so my dad can post it to his WhatsApp status himself.'},
+ {k:'b-c',i:'J',c:'#8fb8ff',t:'Java Deep-Dive Lab',d:'My Maven playground for taking Java apart — streams, multithreading, CompletableFuture and algorithms.',l:'https://github.com/grinder-23/java-interview-preparation'},
+ {k:'b-d',term:1},
+ {k:'b-e',beyond:1}
+];
+$('bento').innerHTML=builds.map(b=>{
+ if(b.term)return `<button class="spot rv termtile ${b.k}" id="tt" type="button"><span style="color:var(--dim)">delver ~ % whoami</span><pre>Kishore G — aka Delver.
+Press \` anywhere to open
+the real terminal.</pre><span style="color:var(--hot2)">Open terminal →</span></button>`;
+ if(b.beyond)return `<div class="spot rv ${b.k}"><h3 style="margin-top:0">Beyond the code</h3><p>I chase subjects to expert depth — off the keyboard, you'll find me in Indian philosophy classes.</p><div class="cloud">${['Cryptography','Electronics','Payment systems','Nyaya','Mimamsa','Advaita','Distributed systems'].map(x=>`<span>${x}</span>`).join('')}</div></div>`;
+ return `<div class="spot rv ${b.k}" style="--c:${b.c}"><div class="glow"></div><div class="ico">${b.i}</div><h3>${b.t}</h3><p>${b.d}</p>${b.l?`<a href="${b.l}" target="_blank" rel="noopener">View on GitHub →</a>`:''}</div>`}).join('');
+
+// skills
+const sk={"Backend":["Java 17","Spring Boot","REST APIs","Microservices","Gradle · Maven"],"Frontend":["Angular","TypeScript","Reactive forms","HTML · CSS"],"Data & cloud":["MongoDB","Aggregation & views","SQL","Docker","GCP"],"Security":["Application security","Android malware analysis","Access control design","Watermarking"]};
+$('sk').innerHTML=Object.entries(sk).map(([k,v])=>`<div class="spot rv"><h3>${k}</h3><ul>${v.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+
+// typing role
+const roles=["I build secure full stack apps.","Java · Spring Boot · Angular.","Building Agamya end to end.","Security-minded engineer."],el=$('type');
+if(!still){let r=0,c=roles[0].length,del=true;const tick=()=>{if(del){c--;if(c<=0){del=false;r=(r+1)%roles.length}}else{c++;if(c>=roles[r].length){del=true;el.textContent=roles[r];return setTimeout(tick,2400)}}el.textContent=roles[r].slice(0,Math.max(c,0))||'\u200b';setTimeout(tick,del?30:55)};setTimeout(tick,3000)}
+
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.rv').forEach((x,i)=>{x.style.transitionDelay=(x.parentElement.children.length>2?([...x.parentElement.children].indexOf(x)%5)*70:0)+'ms';io.observe(x)});
+
+// sticky story
+const panels=[...document.querySelectorAll('.panel')],imgs=[...$('screens').children],dots=[...$('dots').children];
+const pio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const i=+e.target.dataset.i;panels.forEach(p=>p.classList.toggle('on',p===e.target));imgs.forEach((m,j)=>m.classList.toggle('on',j===i));dots.forEach((d,j)=>d.classList.toggle('on',j===i))}}),{rootMargin:'-45% 0px -45% 0px'});
+panels.forEach(p=>pio.observe(p));
+
+// scroll progress + lit words
+const prog=$('prog');
+const onScroll=()=>{const h=document.documentElement;prog.style.transform=`scaleX(${h.scrollTop/(h.scrollHeight-h.clientHeight)})`;
+ const r=lit.getBoundingClientRect(),vh=innerHeight,p=Math.min(1,Math.max(0,(vh*.85-r.top)/(r.height+vh*.35)));const n=Math.round(p*words.length);words.forEach((w,i)=>w.classList.toggle('on',still||i<n))};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+// spotlight cards + photo tilt + magnetic buttons
+addEventListener('pointermove',e=>{const s=e.target.closest&&e.target.closest('.spot');if(s){const b=s.getBoundingClientRect();s.style.setProperty('--mx',e.clientX-b.left+'px');s.style.setProperty('--my',e.clientY-b.top+'px')}});
+const fr=$('frame');
+if(!still&&matchMedia('(pointer:fine)').matches){
+ fr.parentElement.addEventListener('pointermove',e=>{const b=fr.getBoundingClientRect(),x=(e.clientX-b.left)/b.width-.5,y=(e.clientY-b.top)/b.height-.5;fr.style.setProperty('--ry',x*10+'deg');fr.style.setProperty('--rx',-y*10+'deg')});
+ fr.parentElement.addEventListener('pointerleave',()=>{fr.style.setProperty('--ry','0deg');fr.style.setProperty('--rx','0deg')});
+ document.querySelectorAll('.mag').forEach(m=>{m.addEventListener('pointermove',e=>{const b=m.getBoundingClientRect();m.style.transform=`translate(${(e.clientX-b.left-b.width/2)*.18}px,${(e.clientY-b.top-b.height/2)*.3}px)`});m.addEventListener('pointerleave',()=>m.style.transform='')})}
+
+// terminal
+const T=$('term'),O=$('tout'),I=$('tcmd');
+const esc=x=>x.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const C={
+ help:"commands: <span class='c'>whoami</span>  <span class='c'>ls</span>  <span class='c'>cat agamya.txt</span>  <span class='c'>skills</span>  <span class='c'>contact</span>  <span class='c'>resume</span>  <span class='c'>delve</span>  <span class='c'>sudo</span>  <span class='c'>clear</span>  <span class='c'>exit</span>",
+ whoami:"Kishore G — aka Delver.\nFull stack developer. Electronics engineer. Security nerd.\nWakes at 4:30, digs to first principles, then builds.",
+ ls:"agamya.txt   india-uncut-studio/   panchangam-card/   java-deep-dive/   resume.pdf",
+ "cat agamya.txt":"Agamya — a reading room that never hands over the book.\n→ pages served as watermarked tiles, never files\n→ role + ACL access control\n→ Spring Boot · Angular · GCP\nstatus: <span class='g'>building</span>",
+ skills:"backend   Java 17, Spring Boot, REST, microservices\nfrontend  Angular, TypeScript, reactive forms\ndata      MongoDB views, aggregation, indexing\ncloud     GCP (Associate Cloud Engineer), Docker\nsecurity  static & dynamic app analysis",
+ contact:"email     kishoreg.swe@gmail.com\nlinkedin  linkedin.com/in/my-kishore-g\ngithub    github.com/thedelverdev",
+ delve:"You found the terminal. That's exactly the kind of curiosity I like.\nLet's build something → type <span class='c'>contact</span>",
+ sudo:"Nice try. Root access is earned, not typed.",
+ "sudo rm -rf /":"Permission denied. Delver guards this system."
+};
+const say=h=>{O.insertAdjacentHTML('beforeend',h+'\n');O.scrollTop=O.scrollHeight};
+const open=()=>{if(!T.classList.contains('on')){T.classList.add('on');if(!O.textContent)say("Welcome to thedelver.dev\ntype <span class='c'>help</span> to start");setTimeout(()=>I.focus(),50)}};
+const close=()=>T.classList.remove('on');
+$('topen').addEventListener('click',open);$('tt').addEventListener('click',open);$('tclose').addEventListener('click',close);
+addEventListener('keydown',e=>{if(e.key==='`'&&document.activeElement!==I){e.preventDefault();T.classList.contains('on')?close():open()}else if(e.key==='Escape')close()});
+$('tform').addEventListener('submit',e=>{e.preventDefault();const v=I.value.trim().toLowerCase();I.value='';if(!v)return;say("<span class='g'>delver ~ %</span> "+esc(v));
+ if(v==='clear'){O.innerHTML='';return}if(v==='exit'){close();return}
+ if(v==='resume'||v==='open resume.pdf'){say('opening résumé…');location.href='Kishore_G_Resume.pdf';return}
+ say(C[v]||"command not found: "+esc(v)+" — try <span class='c'>help</span>")});
+
+// copy email
+const cp=$('copy');
+cp.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('kishoreg.swe@gmail.com');cp.textContent='Copied ✓'}catch(e){cp.textContent='kishoreg.swe@gmail.com'}setTimeout(()=>cp.textContent='Copy email',2500)});
+}
+</script>
+</body>
+</html>
